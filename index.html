@@ -1,727 +1,422 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="José Joaquín Jiménez Serrano — Software Developer. Web and mobile projects using React, React Native, C#/.NET, Java Spring Boot, and SQL. Full stack development with a security-focused approach." />
-  <meta name="keywords" content="Software Developer, Full Stack Developer, React, React Native, C#, .NET, Java Spring Boot, TypeScript, SQL Server, REST APIs, Cybersecurity, Costa Rica" />
-  <meta property="og:title" content="Jose Joaquín Jiménez Serrano — Portfolio" />
-        <meta property="og:description" content="Software Developer | Web, Mobile &amp; Application Security" />
-        <meta property="og:image" content="https://jjjoaquin10.github.io/Portfolio/portf.png" />
-        <meta property="og:url" content="https://jjjoaquin10.github.io/Portfolio/" />
-        <meta property="og:type" content="website" />
-  <title>José Joaquín Jiménez Serrano | Software Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0b12">
+  <title>José Joaquín Jiménez Serrano | Software Developer in Costa Rica</title>
+  <meta name="description" content="Software developer in Heredia, Costa Rica. Explore my full-stack web and mobile work, software development internship and cybersecurity training.">
+  <link rel="canonical" href="https://jjjoaquin10.github.io/Portfolio/">
+  <meta property="og:title" content="José Joaquín Jiménez Serrano | Software Developer">
+  <meta property="og:description" content="Full-stack web and mobile development, with a background in cybersecurity. Based in Heredia, Costa Rica.">
+  <meta property="og:image" content="https://jjjoaquin10.github.io/Portfolio/portf.png">
+  <meta property="og:url" content="https://jjjoaquin10.github.io/Portfolio/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23191930'/%3E%3Cpath d='M16 9v15a5 5 0 0 1-10 0M30 9v15a5 5 0 0 1-10 0' fill='none' stroke='%23bda4ff' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #0a0a0f;
-      --bg-card: #111118;
-      --bg-card-hover: #16161f;
-      --accent: #6366f1;
-      --accent-2: #8b5cf6;
-      --accent-glow: rgba(99, 102, 241, 0.15);
-      --accent-border: rgba(99, 102, 241, 0.3);
-      --green: #10b981;
-      --green-soft: rgba(16, 185, 129, 0.1);
-      --text: #f1f5f9;
-      --text-muted: #94a3b8;
-      --text-dim: #64748b;
-      --border: #1e1e2e;
-      --border-light: #2a2a3e;
-      --radius: 12px;
-      --radius-lg: 20px;
-      --shadow: 0 4px 24px rgba(0,0,0,0.4);
-      --shadow-lg: 0 8px 48px rgba(0,0,0,0.6);
-      --font: 'Inter', system-ui, sans-serif;
-      --mono: 'JetBrains Mono', monospace;
-      --transition: 0.2s ease;
-      --nav-h: 64px;
+      color-scheme: dark;
+      --bg: #0a0b12;
+      --panel: #11131f;
+      --ink: #f8f8ff;
+      --text: #c1c4d7;
+      --muted: #a6acc6;
+      --line: #2c2e42;
+      --violet: #b7a4ff;
+      --mint: #7fe6d3;
+      --mono: "JetBrains Mono", ui-monospace, monospace;
     }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: var(--font); background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
-    a { color: inherit; text-decoration: none; }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 5rem; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 400 clamp(1rem, .91rem + .22vw, 1.15rem)/1.7 Inter, system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    h1, h2, h3, p, ul, figure, dl, dd { margin: 0; }
+    h1, h2, h3, strong, dt { color: var(--ink); }
+    h1, h2, h3 { line-height: 1.13; letter-spacing: -.045em; }
+    h2 { font-size: clamp(2rem, 1.45rem + 2vw, 3.35rem); }
+    h3 { font-size: clamp(1.35rem, 1.1rem + .6vw, 1.75rem); letter-spacing: -.03em; }
+    strong, dt { font-weight: 600; }
+    a { color: var(--violet); text-underline-offset: .23em; }
+    a:hover { color: white; }
+    a, button { -webkit-tap-highlight-color: #ab8dff33; }
+    :focus-visible { outline: 3px solid var(--mint); outline-offset: 5px; border-radius: 4px; }
+    ::selection { background: #c2b4ff; color: var(--bg); }
+    .wrap { width: min(84rem, 89%); margin: 0 auto; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.65rem; }
+    .eyebrow, .date {
+      color: var(--muted);
+      font: 500 .86rem/1.6 var(--mono);
+    }
+    .eyebrow { text-transform: uppercase; letter-spacing: .105em; color: var(--violet); }
+    .link { display: inline-flex; gap: .45rem; align-items: center; font-weight: 600; text-decoration: none; }
+    .link:hover { text-decoration: underline; }
+    .skip { position: fixed; top: -8rem; left: 5%; z-index: 5; padding: .6rem 1rem; background: var(--panel); }
+    .skip:focus { top: 1rem; }
 
-    /* NAV */
-    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; height: var(--nav-h); display: flex; align-items: center; justify-content: space-between; padding: 0 clamp(24px, 5vw, 80px); background: rgba(10,10,15,0.85); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); }
-    .nav-logo { font-family: var(--mono); font-size: 15px; color: var(--accent); font-weight: 500; letter-spacing: 0.5px; }
-    .nav-logo span { color: var(--text-muted); }
-    .nav-links { display: flex; gap: 8px; list-style: none; }
-    .nav-links a { font-size: 14px; font-weight: 500; color: var(--text-muted); padding: 6px 14px; border-radius: 8px; transition: var(--transition); }
-    .nav-links a:hover { color: var(--text); background: var(--bg-card); }
-    .nav-cta { background: var(--accent); color: #fff !important; padding: 7px 18px !important; border-radius: 8px !important; }
-    .nav-cta:hover { background: var(--accent-2) !important; color: #fff !important; }
+    /* Navigation stays usable without JavaScript. */
+    header { position: sticky; top: 0; z-index: 3; background: #0a0b12f7; border-bottom: 1px solid var(--line); }
+    .bar { display: flex; align-items: center; justify-content: space-between; min-height: 4.7rem; gap: .75rem; }
+    .logo { color: white; font-size: 1.6rem; font-weight: 800; letter-spacing: -.055em; text-decoration: none; }
+    .logo span { color: var(--violet); }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem clamp(.95rem, 2.2vw, 2.45rem); align-items: center; }
+    nav a, #menu { font: 500 .94rem/1.5 Inter, system-ui, sans-serif; text-decoration: none; color: var(--text); padding: .65rem 0; }
+    nav a:last-child, #menu { color: var(--ink); background: var(--panel); border: 1px solid #595276; border-radius: .55rem; padding: .58rem 1.1rem; }
+    #menu { display: none; cursor: pointer; }
+    nav a:hover, nav a:focus-visible { color: var(--violet); }
 
-    /* LAYOUT */
-    .container { max-width: 1100px; margin: 0 auto; padding: 0 clamp(24px, 5vw, 48px); }
-    section { padding: 96px 0; }
+    /* Hero and original inline illustration */
+    .intro {
+      background: radial-gradient(ellipse 37% 72% at 74% 48%, #2c205380, transparent 100%);
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.12fr 1fr;
+      align-items: center;
+      gap: 1rem;
+      padding: clamp(4rem, 6.2vw, 7.3rem) 0;
+    }
+    .location { display: flex; align-items: center; gap: .75rem; color: var(--text); font: 500 .9rem/1.6 var(--mono); }
+    .location::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 5px #7fe6d317; }
+    .name { margin: 1.7rem 0 .95rem; letter-spacing: -.035em; color: var(--ink); font-size: clamp(1.24rem, 1.8vw, 1.7rem); font-weight: 600; line-height: 1.35; }
+    h1 { font-size: clamp(3.15rem, 7.05vw, 6.65rem); letter-spacing: -.074em; line-height: .99; font-weight: 700; }
+    h1 span { display: block; color: var(--violet); }
+    .lead { margin: 1.65rem 0 2rem; max-width: 32em; line-height: 1.55; font-size: clamp(1.08rem, 1.4vw, 1.34rem); }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .85rem;
+      background: #bcaaff;
+      color: #141127;
+      border-radius: .65rem;
+      padding: .85rem 1.25rem;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+    }
+    .cta:hover { background: #d3c7ff; color: #100e20; }
+    .hero .link { color: var(--ink); font-size: 1rem; }
+    .art { display: block; width: 100%; height: auto; }
+    .art text { fill: #d6d2fa; font: 500 16px var(--mono); letter-spacing: 1px; }
 
-    /* HERO */
-    .hero { min-height: 100vh; display: flex; align-items: center; padding-top: var(--nav-h); position: relative; overflow: hidden; }
-    .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(99,102,241,0.12), transparent 70%); pointer-events: none; }
-    .hero-grid { display: grid; grid-template-columns: 1fr auto; gap: 64px; align-items: center; }
-    .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--green-soft); border: 1px solid rgba(16,185,129,0.2); color: var(--green); font-size: 12px; font-weight: 600; padding: 5px 14px; border-radius: 999px; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 24px; }
-    .badge-dot { width: 7px; height: 7px; background: var(--green); border-radius: 50%; animation: pulse 2s infinite; }
-    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.8); } }
-    .hero-name { font-size: clamp(36px, 5vw, 64px); font-weight: 800; letter-spacing: -1.5px; line-height: 1.05; margin-bottom: 16px; }
-    .hero-name .highlight { background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-    .hero-role { font-size: clamp(15px, 2vw, 18px); color: var(--text-muted); font-weight: 400; margin-bottom: 24px; line-height: 1.7; }
-    .hero-role strong { color: var(--text); font-weight: 600; }
-    .hero-desc { font-size: 16px; color: var(--text-muted); max-width: 520px; line-height: 1.75; margin-bottom: 40px; }
-    .hero-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px; }
-    .tag { font-family: var(--mono); font-size: 12px; font-weight: 500; color: var(--accent); background: var(--accent-glow); border: 1px solid var(--accent-border); padding: 5px 12px; border-radius: 6px; }
-    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
-    .btn { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; padding: 12px 24px; border-radius: 10px; transition: var(--transition); cursor: pointer; border: none; }
-    .btn-primary { background: var(--accent); color: #fff; }
-    .btn-primary:hover { background: var(--accent-2); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(99,102,241,0.35); }
-    .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border-light); }
-    .btn-outline:hover { background: var(--bg-card); border-color: var(--accent-border); transform: translateY(-1px); }
-    .hero-visual { display: flex; flex-direction: column; gap: 12px; }
-    .stat-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 24px; min-width: 180px; transition: var(--transition); }
-    .stat-card:hover { border-color: var(--accent-border); transform: translateY(-2px); }
-    .stat-number { font-size: 28px; font-weight: 800; color: var(--accent); letter-spacing: -1px; }
-    .stat-label { font-size: 12px; font-weight: 500; color: var(--text-muted); margin-top: 2px; }
+    /* Shared section layout */
+    .block { border-top: 1px solid var(--line); padding: clamp(3rem, 5.3vw, 6.25rem) 0; }
+    .split { display: grid; grid-template-columns: 30% 1fr; gap: 2rem 5%; }
+    .copy { max-width: 68ch; }
+    .copy p + p { margin-top: 1em; }
+    .copy .opening { color: var(--ink); font-size: clamp(1.24rem, 1.65vw, 1.56rem); line-height: 1.45; letter-spacing: -.023em; }
+    .heading { display: flex; align-items: center; gap: .85rem; margin-bottom: 1rem; }
+    .heading::before { content: ""; width: 1.7rem; height: 2px; background: var(--violet); }
+    .entries > * + * { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+    .entries h3 { margin: .5rem 0 .65rem; }
+    .org { color: var(--violet); font-weight: 500; margin-bottom: .8rem; }
+    .entries ul { padding-left: 1.25rem; }
+    li + li { margin-top: .45rem; }
+    li::marker { color: var(--violet); }
+    .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin: 2.25rem 0 1.5rem; }
+    .card { padding: clamp(1.35rem, 2.5vw, 2.6rem); border-radius: 1.15rem; background: linear-gradient(135deg, #19182b, var(--panel)); border: 1px solid #37354f; }
+    .card + .card { background: linear-gradient(135deg, #111f29, var(--panel)); }
+    .card + .card .eyebrow { color: var(--mint); }
+    .card h3 { margin: .85rem 0 1rem; font-size: clamp(1.55rem, 2.25vw, 2.2rem); }
+    .card p + p, .card .link { margin-top: 1rem; }
+    .tools { display: grid; grid-template-columns: 1fr 1fr; gap: 1.7rem 2rem; }
+    .tools dd { font-size: .95em; }
+    .tools dt { margin-bottom: .25rem; }
+    .course { display: block; width: fit-content; margin-top: .95rem; }
+    .contact { background: radial-gradient(ellipse at bottom left, #241b43, transparent 75%); }
+    .contact p { margin: 1rem 0 1.8rem; }
+    .email { max-width: 100%; word-break: break-word; display: inline-block; }
+    footer { border-top: 1px solid var(--line); padding: 1.5rem 0; color: var(--muted); font-size: .91rem; }
+    footer .row { justify-content: space-between; }
 
-    /* SECTION TITLES */
-    .section-label { font-family: var(--mono); font-size: 12px; font-weight: 500; color: var(--accent); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; }
-    .section-title { font-size: clamp(26px, 3.5vw, 40px); font-weight: 800; letter-spacing: -0.8px; line-height: 1.2; margin-bottom: 16px; }
-    .section-sub { font-size: 16px; color: var(--text-muted); max-width: 520px; }
-    .section-header { margin-bottom: 56px; }
-    .divider { width: 48px; height: 3px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); border-radius: 2px; margin: 14px 0 20px; }
-
-    /* ABOUT */
-    #about { background: var(--bg); }
-    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
-    .about-text p { font-size: 16px; color: var(--text-muted); line-height: 1.85; margin-bottom: 18px; }
-    .about-text p strong { color: var(--text); }
-    .about-focus-list { list-style: none; display: grid; gap: 10px; margin-top: 8px; }
-    .about-focus-list li { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 500; color: var(--text-muted); }
-    .focus-icon { width: 28px; height: 28px; background: var(--accent-glow); border: 1px solid var(--accent-border); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 13px; flex-shrink: 0; }
-
-    /* PROJECTS */
-    #projects { background: var(--bg-card); }
-    .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; }
-    .project-card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 32px; transition: var(--transition); position: relative; overflow: hidden; }
-    .project-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); opacity: 0; transition: var(--transition); }
-    .project-card:hover { border-color: var(--accent-border); transform: translateY(-4px); box-shadow: var(--shadow-lg); }
-    .project-card:hover::before { opacity: 1; }
-    .project-card.featured { grid-column: span 2; background: linear-gradient(135deg, #0d0d1a, #111120); border-color: var(--accent-border); }
-    .project-card.featured::before { opacity: 1; }
-    .project-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 16px; }
-    .project-status { font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.5px; }
-    .status-active { background: var(--green-soft); color: var(--green); border: 1px solid rgba(16,185,129,0.2); }
-    .status-complete { background: rgba(99,102,241,0.1); color: var(--accent); border: 1px solid var(--accent-border); }
-    .status-wip { background: rgba(245,158,11,0.1); color: #f59e0b; border: 1px solid rgba(245,158,11,0.2); }
-    .project-icon { font-size: 32px; margin-bottom: 14px; display: block; }
-    .project-title { font-size: 20px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 6px; }
-    .project-role { font-size: 12px; font-weight: 500; color: var(--accent); font-family: var(--mono); margin-bottom: 14px; }
-    .project-desc { font-size: 14px; color: var(--text-muted); line-height: 1.75; margin-bottom: 20px; }
-    .project-stack { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
-    .stack-badge { font-family: var(--mono); font-size: 11px; font-weight: 500; color: var(--text-dim); background: var(--bg-card-hover); border: 1px solid var(--border-light); padding: 3px 9px; border-radius: 5px; }
-    .project-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: var(--accent); transition: var(--transition); }
-    .project-link:hover { color: var(--accent-2); gap: 10px; }
-    .project-highlights { list-style: none; margin: 12px 0 20px; display: grid; gap: 8px; }
-    .project-highlights li { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: var(--text-muted); }
-    .project-highlights li::before { content: '→'; color: var(--accent); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
-    .metric-badge { display: inline-flex; align-items: center; gap: 5px; font-family: var(--mono); font-size: 11px; font-weight: 600; color: var(--green); background: var(--green-soft); border: 1px solid rgba(16,185,129,0.2); padding: 4px 10px; border-radius: 6px; margin-bottom: 14px; }
-
-    /* SKILLS */
-    #skills { background: var(--bg); }
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
-    .skill-category { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; transition: var(--transition); }
-    .skill-category:hover { border-color: var(--accent-border); transform: translateY(-2px); }
-    .skill-cat-icon { font-size: 24px; margin-bottom: 12px; }
-    .skill-cat-name { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text-muted); margin-bottom: 16px; }
-    .skill-pills { display: flex; flex-wrap: wrap; gap: 7px; }
-    .skill-pill { font-family: var(--mono); font-size: 12px; font-weight: 500; padding: 5px 11px; border-radius: 7px; background: var(--bg-card-hover); border: 1px solid var(--border-light); color: var(--text); transition: var(--transition); }
-    .skill-pill:hover { border-color: var(--accent-border); color: var(--accent); }
-
-    /* CERTIFICATIONS */
-    .cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; margin-top: 20px; }
-    .cert-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 24px; display: flex; gap: 16px; align-items: flex-start; transition: var(--transition); }
-    .cert-card:hover { border-color: var(--accent-border); }
-    .cert-icon { width: 40px; height: 40px; flex-shrink: 0; background: rgba(0,119,181,0.1); border: 1px solid rgba(0,119,181,0.2); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
-    .cert-name { font-size: 14px; font-weight: 700; margin-bottom: 2px; }
-    .cert-issuer { font-size: 12px; color: var(--accent); font-weight: 500; }
-    .cert-date { font-size: 11px; color: var(--text-dim); font-family: var(--mono); margin-top: 3px; }
-
-    /* EXPERIENCE */
-    #experience { background: var(--bg-card); }
-    .timeline { position: relative; }
-    .timeline::before { content: ''; position: absolute; left: 20px; top: 8px; bottom: 8px; width: 1px; background: linear-gradient(to bottom, var(--accent), transparent); }
-    .timeline-item { display: flex; gap: 32px; margin-bottom: 48px; }
-    .timeline-dot { width: 40px; height: 40px; flex-shrink: 0; background: var(--accent-glow); border: 2px solid var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; z-index: 1; }
-    .timeline-content { flex: 1; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px 32px; transition: var(--transition); }
-    .timeline-content:hover { border-color: var(--accent-border); }
-    .timeline-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; flex-wrap: wrap; }
-    .timeline-period { font-family: var(--mono); font-size: 11px; font-weight: 500; color: var(--accent); background: var(--accent-glow); border: 1px solid var(--accent-border); padding: 3px 10px; border-radius: 5px; }
-    .timeline-company { font-size: 13px; color: var(--text-muted); font-weight: 500; }
-    .timeline-title { font-size: 18px; font-weight: 700; margin-bottom: 6px; letter-spacing: -0.3px; }
-    .timeline-subtitle { font-size: 13px; color: var(--text-dim); font-family: var(--mono); margin-bottom: 16px; }
-    .timeline-list { list-style: none; display: grid; gap: 8px; }
-    .timeline-list li { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; color: var(--text-muted); }
-    .timeline-list li::before { content: '▸'; color: var(--accent); font-size: 12px; flex-shrink: 0; margin-top: 2px; }
-
-    /* EDUCATION */
-    #education { background: var(--bg); }
-    .edu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
-    .edu-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px 32px; transition: var(--transition); display: flex; gap: 20px; align-items: flex-start; }
-    .edu-card:hover { border-color: var(--accent-border); transform: translateY(-2px); }
-    .edu-icon { width: 48px; height: 48px; flex-shrink: 0; background: var(--accent-glow); border: 1px solid var(--accent-border); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; }
-    .edu-degree { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
-    .edu-school { font-size: 13px; color: var(--accent); font-weight: 500; margin-bottom: 4px; }
-    .edu-period { font-size: 12px; color: var(--text-dim); font-family: var(--mono); }
-    .edu-desc { font-size: 13px; color: var(--text-muted); margin-top: 8px; line-height: 1.6; }
-
-    /* CONTACT */
-    #contact { background: var(--bg-card); }
-    .contact-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
-    .contact-text p { font-size: 16px; color: var(--text-muted); line-height: 1.75; margin-bottom: 32px; }
-    .contact-links { display: flex; flex-direction: column; gap: 12px; }
-    .contact-link { display: flex; align-items: center; gap: 14px; padding: 16px 20px; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); font-size: 14px; font-weight: 500; transition: var(--transition); }
-    .contact-link:hover { border-color: var(--accent-border); transform: translateX(4px); }
-    .contact-link-icon { width: 36px; height: 36px; flex-shrink: 0; background: var(--accent-glow); border: 1px solid var(--accent-border); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px; }
-    .contact-link-info { flex: 1; }
-    .contact-link-label { font-size: 11px; font-weight: 600; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.5px; }
-    .contact-link-value { font-size: 14px; font-weight: 500; color: var(--text); }
-    .contact-link-arrow { color: var(--text-dim); font-size: 18px; transition: var(--transition); }
-    .contact-link:hover .contact-link-arrow { color: var(--accent); }
-    .lang-grid { display: grid; gap: 10px; margin-top: 8px; }
-    .lang-item { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; }
-    .lang-name { font-size: 14px; font-weight: 600; }
-    .lang-flag { font-size: 18px; }
-    .lang-level { font-size: 12px; font-weight: 500; color: var(--text-dim); font-family: var(--mono); }
-
-    /* FOOTER */
-    footer { background: var(--bg); border-top: 1px solid var(--border); padding: 32px clamp(24px, 5vw, 80px); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
-    .footer-brand { font-family: var(--mono); font-size: 13px; color: var(--text-dim); }
-    .footer-brand span { color: var(--accent); }
-    .footer-links { display: flex; gap: 20px; }
-    .footer-links a { font-size: 13px; color: var(--text-dim); transition: var(--transition); }
-    .footer-links a:hover { color: var(--accent); }
-
-    /* SCROLL PROGRESS */
-    #scroll-progress { position: fixed; top: 0; left: 0; height: 2px; z-index: 200; background: linear-gradient(90deg, var(--accent), var(--accent-2)); width: 0%; transition: width 0.1s linear; }
-
-    /* RESPONSIVE */
-    @media (max-width: 900px) { .hero-grid, .about-grid, .contact-wrapper { grid-template-columns: 1fr; } .hero-visual { flex-direction: row; flex-wrap: wrap; } .project-card.featured { grid-column: span 1; } }
-    @media (max-width: 600px) { .nav-links { display: none; } section { padding: 72px 0; } }
-
-    /* ANIMATIONS */
-    .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.5s ease, transform 0.5s ease; }
-    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    @media (max-width: 55rem) {
+      .split { grid-template-columns: 1fr; }
+      .bar { flex-wrap: wrap; padding: .6rem 0; min-height: 4rem; gap: .25rem; }
+      header:has(#menu[hidden]) { position: static; }
+      #menu:not([hidden]) { display: block; }
+      nav { width: 100%; padding: .45rem 0; }
+      #menu[aria-expanded="false"]:not([hidden]) + nav { display: none; }
+      #menu[aria-expanded="true"] + nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-height: 65vh; overflow: auto; padding: .75rem; }
+      nav a:last-child { background: none; padding: .65rem 0; border: 0; color: var(--violet); }
+      .projects { gap: 1rem; }
+    }
+    @media (max-width: 44rem) {
+      .intro { background: radial-gradient(ellipse 75% 43% at 50% 74%, #2c205380, transparent); }
+      .hero { grid-template-columns: 1fr; padding: 3.5rem 0 1.75rem; gap: 1.7rem; }
+      h1 { font-size: clamp(2.75rem, 15.2vw, 5.15rem); }
+      .name { margin: 1.4rem 0 .85rem; font-size: clamp(1.05rem, 4.95vw, 1.45rem); }
+      .lead { margin: 1.35rem 0 1.65rem; }
+      .art { width: min(100%, 23rem); margin: auto; }
+      .projects, .tools { grid-template-columns: 1fr; }
+      .hero .row { gap: 1.15rem; }
+      .cta { padding: .8rem 1rem; gap: .5rem; }
+      .heading { margin-bottom: .6rem; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; }
+      a { transition: background-color .2s ease, color .2s ease; }
+      .art .signals { animation: flow 4s ease-out 1; }
+      @keyframes flow { to { stroke-dashoffset: -40; } }
+    }
   </style>
 </head>
-<body>
-  <div id="scroll-progress"></div>
-
-  <!-- NAV -->
-  <nav>
-    <div class="nav-logo">JJ<span>.</span>dev</div>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact" class="nav-cta">Contact</a></li>
-    </ul>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="container">
-      <div class="hero-grid">
-        <div class="hero-content">
-          <div class="hero-badge">
-            <span class="badge-dot"></span>
-            Open to Remote Roles &mdash; Costa Rica / LATAM / US-Friendly
-          </div>
-          <h1 class="hero-name">
-            José Joaquín<br />
-            <span class="highlight">Jiménez Serrano</span>
-          </h1>
-          <p class="hero-role">
-            <strong>Software Developer</strong> &middot; Full Stack Web &amp; Mobile<br />
-            React &bull; React Native &bull; .NET &bull; Java Spring Boot &bull; SQL Server
-          </p>
-          <p class="hero-desc">
-            I build web and mobile applications, from user interfaces and REST APIs to relational data models. My cybersecurity background informs how I approach authentication, permissions, and input validation.
-          </p>
-          <div class="hero-tags">
-            <span class="tag">React Native</span>
-            <span class="tag">.NET / C#</span>
-            <span class="tag">Java Spring Boot</span>
-            <span class="tag">SQL Server</span>
-            <span class="tag">JWT / RBAC</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">OWASP</span>
-            <span class="tag">REST APIs</span>
-            <span class="tag">Docker</span>
-            <span class="tag">Azure</span>
-            <span class="tag">Git</span>
-          </div>
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">View My Work &#8594;</a>
-            <a href="#contact" class="btn btn-outline">Get In Touch</a>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="stat-card fade-in">
-            <div class="stat-number">Web</div>
-            <div class="stat-label">Full Stack Applications</div>
-          </div>
-          <div class="stat-card fade-in">
-            <div class="stat-number">Mobile</div>
-            <div class="stat-label">React Native Development</div>
-          </div>
-          <div class="stat-card fade-in">
-            <div class="stat-number">APIs</div>
-            <div class="stat-label">Backend &amp; Data Modeling</div>
-          </div>
-          <div class="stat-card fade-in">
-            <div class="stat-number">Security</div>
-            <div class="stat-label">Built into My Approach</div>
-          </div>
-        </div>
-      </div>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="bar wrap">
+      <a class="logo" href="#top" aria-label="JJ.dev home">JJ<span>.dev</span></a>
+      <button id="menu" type="button" hidden aria-controls="navigation" aria-expanded="false">Menu</button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact <span aria-hidden="true">↘</span></a>
+      </nav>
     </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-left">
-          <div class="section-label">About Me</div>
-          <h2 class="section-title">Engineering with a<br /><span style="color:var(--accent)">Security-First</span> mindset</h2>
-          <div class="divider"></div>
-          <div class="about-text">
-            <p>I am a <strong>Full Stack Developer</strong> working across frontend, backend, and relational databases. My projects connect user-facing features with the APIs and data they depend on. Core stack: <strong>React, React Native, .NET, Java Spring Boot, TypeScript, C#, and SQL Server</strong>.</p>
-            <p>Currently a <strong>final-year Information Systems Engineering student</strong> at Universidad Latina de Costa Rica, completing my professional internship requirement, with a cybersecurity specialization from <strong>Universidad Fidelitas</strong> and course credentials in <strong>Introduction to Networks</strong> and <strong>Switching, Routing &amp; Wireless Essentials</strong> from Cisco Networking Academy.</p>
-            <p>I value <strong>clear requirements, maintainable code, testing, and technical documentation</strong>. I use AI-assisted development tools and explore practical AI integrations while reviewing and validating the results.</p>
-          </div>
-        </div>
-        <div class="about-right">
-          <div class="section-label" style="margin-top:8px">What I bring</div>
-          <ul class="about-focus-list" style="margin-top:16px">
-            <li><span class="focus-icon">&#9881;</span> RESTful API design, integration, and security (JWT, RBAC)</li>
-            <li><span class="focus-icon">&#128202;</span> Relational database modeling (SQL Server, normalization, query optimization)</li>
-            <li><span class="focus-icon">&#127758;</span> Modular backend development (.NET, Spring Boot, Node.js)</li>
-            <li><span class="focus-icon">&#128241;</span> Responsive component-based frontend (React, Tailwind CSS)</li>
-            <li><span class="focus-icon">&#128737;</span> Application security (authentication, authorization, and input validation)</li>
-            <li><span class="focus-icon">&#9989;</span> Agile delivery (Scrum/Kanban) with Git collaborative workflows</li>
-            <li><span class="focus-icon">&#129302;</span> AI-assisted development and API integration experiments</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">Selected Work</div>
-        <h2 class="section-title">Projects I have built</h2>
-        <div class="divider"></div>
-        <p class="section-sub">Web and mobile projects combining frontend development, REST APIs, relational databases, and application security.</p>
-      </div>
-      <div class="projects-grid">
-
-        <!-- ALERTACR - Featured -->
-        <div class="project-card featured fade-in">
-          <div class="project-header">
-            <span class="project-icon">&#128681;</span>
-            <span class="project-status status-active">May 2025 &mdash; Jun 2026</span>
-          </div>
-          <div class="project-title">ALERTACR &mdash; Citizen Safety Platform</div>
-          <div class="project-role">Lead Full Stack Developer &mdash; Mobile &amp; Backend</div>
-          <div class="metric-badge">&#9733; Featured by Universidad Latina de Costa Rica</div>
-          <p class="project-desc">
-            Citizen-safety mobile application bringing incident reporting, geolocation, and SOS workflows together. My work spans the mobile interface, backend APIs, access control, and database modeling.
-          </p>
-          <ul class="project-highlights">
-            <li>Developed the React Native mobile interface and .NET backend APIs</li>
-            <li>Implemented JWT authentication and RBAC for protected application workflows</li>
-            <li>Designed and normalized SQL Server database for real-time geolocation events, incident reporting, and SOS workflows</li>
-            <li>Integrated real-time geolocation services powering live incident mapping and emergency alerts</li>
-            <li>Organized backend features into modules with documented responsibilities</li>
-          </ul>
-          <div class="project-stack">
-            <span class="stack-badge">React Native</span>
-            <span class="stack-badge">TypeScript</span>
-            <span class="stack-badge">.NET / C#</span>
-            <span class="stack-badge">SQL Server</span>
-            <span class="stack-badge">JWT</span>
-            <span class="stack-badge">RBAC</span>
-            <span class="stack-badge">Geolocation API</span>
-            <span class="stack-badge">Git / Agile</span>
-          </div>
-          <a class="project-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7425287481962508288/" target="_blank" rel="noopener">View the ULatina feature &#8594;</a>
-        </div>
-
-        <!-- Fundacion Curridabat -->
-        <div class="project-card fade-in">
-          <div class="project-header">
-            <span class="project-icon">&#127758;</span>
-            <span class="project-status status-complete">Completed &bull; Jan&ndash;Mar 2026</span>
-          </div>
-          <div class="project-title">Fundacion Curridabat</div>
-          <div class="project-role">Full Stack Developer &bull; Systems Analyst</div>
-          <div class="metric-badge">&#10003; React &bull; Spring Boot &bull; SQL Server</div>
-          <p class="project-desc">
-            Internal web platform for operational management, user administration, and educational content. Developed across frontend, backend, and database layers, with functional and regression testing before handoff.
-          </p>
-          <ul class="project-highlights">
-            <li>Built full Java Spring Boot backend: controllers, services, DTOs, RESTful APIs across 3 core modules</li>
-            <li>Designed entire relational database: E-R modeling, normalization, and optimized data access patterns</li>
-            <li>Developed responsive React + Tailwind CSS frontend with CRUD operations and multi-module user flows</li>
-            <li>Executed functional, regression, and SQL-level backend testing before delivery</li>
-          </ul>
-          <div class="project-stack">
-            <span class="stack-badge">React</span>
-            <span class="stack-badge">Java Spring Boot</span>
-            <span class="stack-badge">SQL Server</span>
-            <span class="stack-badge">Tailwind CSS</span>
-            <span class="stack-badge">REST APIs</span>
-            <span class="stack-badge">Git / Agile</span>
-          </div>
-        </div>
-
-        <!-- Barberia -->
-        <div class="project-card fade-in">
-          <div class="project-header">
-            <span class="project-icon">&#9986;</span>
-            <span class="project-status status-complete">Completed</span>
-          </div>
-          <div class="project-title">Barberia Management System</div>
-          <div class="project-role">Full Stack Developer</div>
-          <p class="project-desc">Full-stack web application for appointment scheduling, real-time availability management, dashboards, and barbershop administration.</p>
-          <div class="project-stack">
-            <span class="stack-badge">React</span>
-            <span class="stack-badge">Node.js</span>
-            <span class="stack-badge">SQL Server</span>
-          </div>
-        </div>
-
-        <!-- AI Projects -->
-        <div class="project-card fade-in">
-          <div class="project-header">
-            <span class="project-icon">&#129302;</span>
-            <span class="project-status status-wip">Ongoing</span>
-          </div>
-          <div class="project-title">AI Micro Projects</div>
-          <div class="project-role">Learning &amp; Applied Experiments</div>
-          <p class="project-desc">Exploring chatbot integrations, NLP, and Python automation alongside AI-assisted development. This area represents ongoing experimentation rather than a deployed product.</p>
-          <div class="project-stack">
-            <span class="stack-badge">Python</span>
-            <span class="stack-badge">OpenAI API</span>
-            <span class="stack-badge">NLP</span>
-            <span class="stack-badge">Automation</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">Tech Stack</div>
-        <h2 class="section-title">Technologies I work with</h2>
-        <div class="divider"></div>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-category fade-in">
-          <div class="skill-cat-icon">&#9881;</div>
-          <div class="skill-cat-name">Backend</div>
-          <div class="skill-pills">
-            <span class="skill-pill">C# / .NET</span>
-            <span class="skill-pill">ASP.NET Web API</span>
-            <span class="skill-pill">Java Spring Boot</span>
-            <span class="skill-pill">Node.js</span>
-            <span class="skill-pill">Express</span>
-            <span class="skill-pill">REST APIs</span>
-          </div>
-        </div>
-        <div class="skill-category fade-in">
-          <div class="skill-cat-icon">&#128241;</div>
-          <div class="skill-cat-name">Frontend &amp; Mobile</div>
-          <div class="skill-pills">
-            <span class="skill-pill">React Native</span>
-            <span class="skill-pill">React</span>
-            <span class="skill-pill">TypeScript</span>
-            <span class="skill-pill">JavaScript</span>
-            <span class="skill-pill">Tailwind CSS</span>
-            <span class="skill-pill">HTML5 / CSS3</span>
-          </div>
-        </div>
-        <div class="skill-category fade-in">
-          <div class="skill-cat-icon">&#128202;</div>
-          <div class="skill-cat-name">Database</div>
-          <div class="skill-pills">
-            <span class="skill-pill">SQL Server</span>
-            <span class="skill-pill">PostgreSQL</span>
-            <span class="skill-pill">Entity Framework</span>
-            <span class="skill-pill">Stored Procedures</span>
-            <span class="skill-pill">E-R Modeling</span>
-            <span class="skill-pill">Query Optimization</span>
-          </div>
-        </div>
-        <div class="skill-category fade-in">
-          <div class="skill-cat-icon">&#128737;</div>
-          <div class="skill-cat-name">Cybersecurity</div>
-          <div class="skill-pills">
-            <span class="skill-pill">OWASP Top 10</span>
-            <span class="skill-pill">JWT / RBAC</span>
-            <span class="skill-pill">IAM</span>
-            <span class="skill-pill">ISO/IEC 27001</span>
-            <span class="skill-pill">NIST</span>
-            <span class="skill-pill">Kali Linux</span>
-            <span class="skill-pill">Wireshark</span>
-            <span class="skill-pill">Metasploit</span>
-            <span class="skill-pill">nmap</span>
-            <span class="skill-pill">Snort</span>
-          </div>
-        </div>
-        <div class="skill-category fade-in">
-          <div class="skill-cat-icon">&#127760;</div>
-          <div class="skill-cat-name">Networking</div>
-          <div class="skill-pills">
-            <span class="skill-pill">TCP/IP</span>
-            <span class="skill-pill">CCNA Routing &amp; Switching</span>
-            <span class="skill-pill">Wireless Essentials</span>
-            <span class="skill-pill">SSL/TLS</span>
-          </div>
-        </div>
-        <div class="skill-category fade-in">
-          <div class="skill-cat-icon">&#9729;</div>
-          <div class="skill-cat-name">Cloud &amp; DevOps</div>
-          <div class="skill-pills">
-            <span class="skill-pill">Azure App Service</span>
-            <span class="skill-pill">Azure Functions</span>
-            <span class="skill-pill">GitHub Actions</span>
-            <span class="skill-pill">CI/CD</span>
-            <span class="skill-pill">Git</span>
-            <span class="skill-pill">Scrum / Kanban</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Certifications -->
-      <div style="margin-top:56px">
-        <div class="section-label">Training &amp; Credentials</div>
-        <h3 style="font-size:22px;font-weight:700;margin:10px 0 6px;letter-spacing:-0.3px">Cisco Networking Academy</h3>
-        <div class="divider"></div>
-        <div class="cert-grid">
-          <div class="cert-card fade-in">
-            <div class="cert-icon">&#127760;</div>
-            <div>
-              <div class="cert-name">CCNA: Switching, Routing &amp; Wireless Essentials</div>
-              <div class="cert-issuer">Cisco Networking Academy</div>
-              <div class="cert-date">Issued: Dec. 2025</div>
-            </div>
-          </div>
-          <div class="cert-card fade-in">
-            <div class="cert-icon">&#127760;</div>
-            <div>
-              <div class="cert-name">CCNA: Introduction to Networks</div>
-              <div class="cert-issuer">Cisco Networking Academy</div>
-              <div class="cert-date">Issued: Jan. 2022</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">Experience</div>
-        <h2 class="section-title">Development Experience</h2>
-        <div class="divider"></div>
-      </div>
-      <div class="timeline">
-
-        <div class="timeline-item fade-in">
-          <div class="timeline-dot">&#128681;</div>
-          <div class="timeline-content">
-            <div class="timeline-meta">
-              <span class="timeline-period">May 2025 &mdash; Jun 2026</span>
-              <span class="timeline-company">ALERTACR &bull; Remote</span>
-            </div>
-            <div class="timeline-title">Lead Full Stack Developer</div>
-            <div class="timeline-subtitle">React Native &bull; .NET &bull; C# &bull; SQL Server &bull; JWT &bull; RBAC</div>
-            <ul class="timeline-list">
-              <li>Developed mobile and backend features using React Native, .NET, and C#</li>
-              <li>Implemented JWT authentication and role-based access control in the REST API</li>
-              <li>Designed and normalized SQL Server database supporting real-time geolocation, incident reporting, and SOS alert workflows</li>
-              <li>Integrated real-time geolocation services powering live incident mapping and emergency alerts</li>
-              <li>Led full Agile development cycles using Git branching workflows across design, development, testing, and deployment</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="timeline-item fade-in">
-          <div class="timeline-dot">&#127758;</div>
-          <div class="timeline-content">
-            <div class="timeline-meta">
-              <span class="timeline-period">Jan 2026 &mdash; Mar 2026</span>
-              <span class="timeline-company">Fundacion Curridabat &bull; Remote</span>
-            </div>
-            <div class="timeline-title">Full Stack Developer &mdash; Systems Analyst</div>
-            <div class="timeline-subtitle">React &bull; Java Spring Boot &bull; SQL Server &bull; Tailwind CSS</div>
-            <ul class="timeline-list">
-              <li>Developed an internal management platform from requirements through implementation, testing, and handoff</li>
-              <li>Built full Java Spring Boot backend: controllers, services, DTOs, and RESTful APIs covering 3 core modules (courses, users, content)</li>
-              <li>Designed entire relational database: E-R modeling, normalization, and optimized data access patterns</li>
-              <li>Developed responsive React + Tailwind CSS frontend with CRUD operations, form validation, and multi-module flows</li>
-              <li>Executed functional, regression, and SQL-level backend testing before delivery</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">Education</div>
-        <h2 class="section-title">Academic Background</h2>
-        <div class="divider"></div>
-      </div>
-      <div class="edu-grid">
-        <div class="edu-card fade-in">
-          <div class="edu-icon">&#127891;</div>
-          <div>
-            <div class="edu-degree">Bachelor's in Information Systems Engineering</div>
-            <div class="edu-school">Universidad Latina de Costa Rica</div>
-            <div class="edu-period">2021 &mdash; In progress</div>
-            <div class="edu-desc">Covers software development, web &amp; mobile programming, databases, computer networks, cybersecurity, AI, systems architecture, and IT management.</div>
-          </div>
-        </div>
-        <div class="edu-card fade-in">
-          <div class="edu-icon">&#128737;</div>
-          <div>
-            <div class="edu-degree">Specialization in Cybersecurity</div>
-            <div class="edu-school">Universidad Fidelitas</div>
-            <div class="edu-period">Nov. 2024 &mdash; Mar. 2025</div>
-            <div class="edu-desc">96h of training in Cryptography, Network Security, Ethical Hacking, Cyber Risk, and Digital Forensics. Hands-on with Wireshark, Kali Linux, Metasploit, nmap, and Snort.</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="container">
-      <div class="contact-wrapper">
-        <div class="contact-text">
-          <div class="section-label">Get In Touch</div>
-          <h2 class="section-title">Let's build something<br /><span style="color:var(--accent)">great together</span></h2>
-          <div class="divider"></div>
-          <p>Open to Full Stack Developer, Software Engineer, and roles where development, security, and cloud infrastructure intersect. Available for remote opportunities, freelance, and collaborations.</p>
-          <div class="contact-links">
-            <a href="mailto:jimenezserranojj03@gmail.com" class="contact-link">
-              <div class="contact-link-icon">&#9993;</div>
-              <div class="contact-link-info">
-                <div class="contact-link-label">Email</div>
-                <div class="contact-link-value">jimenezserranojj03@gmail.com</div>
-              </div>
-              <span class="contact-link-arrow">&#8250;</span>
-            </a>
-            <a href="https://www.linkedin.com/in/josejoaquinjimenezs" target="_blank" rel="noopener" class="contact-link">
-              <div class="contact-link-icon">&#128101;</div>
-              <div class="contact-link-info">
-                <div class="contact-link-label">LinkedIn</div>
-                <div class="contact-link-value">linkedin.com/in/josejoaquinjimenezs</div>
-              </div>
-              <span class="contact-link-arrow">&#8250;</span>
-            </a>
-            <a href="https://github.com/JJJoaquin10" target="_blank" rel="noopener" class="contact-link">
-              <div class="contact-link-icon">&#128039;</div>
-              <div class="contact-link-info">
-                <div class="contact-link-label">GitHub</div>
-                <div class="contact-link-value">github.com/JJJoaquin10</div>
-              </div>
-              <span class="contact-link-arrow">&#8250;</span>
-            </a>
-          </div>
-        </div>
+  </header>
+  <main id="main">
+    <section class="intro" aria-label="Introduction">
+      <div class="hero wrap">
         <div>
-          <div class="section-label" style="margin-bottom:16px">Languages</div>
-          <div class="lang-grid">
-            <div class="lang-item">
-              <span class="lang-flag">&#127464;&#127479;</span>
-              <span class="lang-name">Spanish</span>
-              <span class="lang-level">Native</span>
-            </div>
-            <div class="lang-item">
-              <span class="lang-flag">&#127482;&#127480;</span>
-              <span class="lang-name">English</span>
-              <span class="lang-level">Professional C1</span>
-            </div>
-            <div class="lang-item">
-              <span class="lang-flag">&#127463;&#127479;</span>
-              <span class="lang-name">Portuguese</span>
-              <span class="lang-level">Basic</span>
-            </div>
+          <p class="location">Heredia, Costa Rica</p>
+          <p class="name">José Joaquín Jiménez Serrano</p>
+          <h1>Software <span>Developer</span></h1>
+          <p class="lead">I build full-stack web and mobile applications with React, TypeScript and SQL. My background in cybersecurity shapes how I handle data and permissions.</p>
+          <div class="row">
+            <a class="cta" href="#experience">View my work <span aria-hidden="true">↓</span></a>
+            <a class="link" href="#contact">Get in touch <span aria-hidden="true">↘</span></a>
           </div>
         </div>
+        <svg class="art" viewBox="0 0 560 480" width="560" height="480" aria-hidden="true" focusable="false">
+          <defs>
+            <pattern id="grid" width="50" height="26" patternUnits="userSpaceOnUse">
+              <path d="M0 13 25 0 50 13 25 26Z" stroke="#9790e3" stroke-opacity=".22" stroke-width=".7" fill="none"/>
+            </pattern>
+            <radialGradient id="fade">
+              <stop offset=".33" stop-color="white"/>
+              <stop offset="1" stop-color="white" stop-opacity="0"/>
+            </radialGradient>
+            <mask id="vignette"><rect width="560" height="480" fill="url(#fade)"/></mask>
+            <linearGradient id="violet" x2=".85" y2="1">
+              <stop stop-color="#a693ff"/><stop offset=".56" stop-color="#6952bc"/><stop offset="1" stop-color="#34266f"/>
+            </linearGradient>
+            <linearGradient id="glass" x2=".9" y2="1">
+              <stop stop-color="#6863b4"/><stop offset="1" stop-color="#211a4c"/>
+            </linearGradient>
+            <linearGradient id="edge">
+              <stop stop-color="#5543ab"/><stop offset=".5" stop-color="#2a2059"/><stop offset="1" stop-color="#9977ff"/>
+            </linearGradient>
+            <path id="plane" d="M-155 0Q-155-5-144-10L-17-76Q0-84 17-76L144-10Q166 0 144 10L17 76Q0 84-17 76L-144 10Q-155 5-155 0Z"/>
+            <path id="lip" d="M-155 0Q-155 5-144 10L-17 76Q0 84 17 76L144 10Q155 5 155 0V14Q155 19 144 24L17 90Q0 98-17 90L-144 24Q-155 19-155 14Z" fill="url(#edge)" stroke="#9687f2"/>
+          </defs>
+          <rect width="560" height="480" fill="url(#grid)" mask="url(#vignette)"/>
+          <g fill="none" stroke="#8d7bd5" stroke-width="1.5">
+            <path d="m76 199-39 20 1 63 85 45m318-167 56 29v57l-65 33M228 72l35-19h46l50 26"/>
+            <path class="signals" d="m94 365 124 66h98l153-81M174 117l-78 41v108l55 30m240-202 69 37v85l-61 32" stroke-dasharray="4 6" stroke="#b29dfd"/>
+          </g>
+          <g transform="translate(266 335)">
+            <use href="#lip"/>
+            <use href="#plane" fill="url(#glass)" stroke="#aa99ff" stroke-width="1.8"/>
+            <g fill="none" stroke="#a2f2dc" stroke-width="3">
+              <ellipse cy="-16" rx="41" ry="14"/>
+              <path d="M-41-16v33a41 14 0 0 0 82 0v-33M-41 0a41 14 0 0 0 82 0"/>
+            </g>
+          </g>
+          <g transform="translate(266 231)">
+            <use href="#lip"/>
+            <use href="#plane" fill="url(#glass)" stroke="#b8aaff" stroke-width="1.8"/>
+            <path d="m-34-18-33 18 33 18m68-36 33 18-33 18M13-26l-26 52" fill="none" stroke="#f0eaff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(266 127)">
+            <use href="#lip"/>
+            <use href="#plane" fill="url(#violet)" stroke="#d0c4ff" stroke-width="2"/>
+            <g transform="matrix(1 .52 -1 .52 0 -4)">
+              <rect x="-69" y="-55" width="138" height="110" rx="10" fill="#241c56" stroke="#e4dfff" stroke-width="3"/>
+              <path d="M-68-29H68" stroke="#b2a5ff" stroke-width="2"/>
+              <g fill="#dcd1ff"><circle cx="-55" cy="-42" r="4"/><circle cx="-42" cy="-42" r="4"/><circle cx="-29" cy="-42" r="4"/></g>
+              <rect x="-55" y="-14" width="38" height="54" rx="5" fill="#8871e5"/>
+              <path d="M0-10H49M0 4H37M0 18H48" stroke="#ece7ff" stroke-width="6" stroke-linecap="round"/>
+              <rect y="30" width="34" height="10" rx="5" fill="#8cf3d5"/>
+            </g>
+          </g>
+          <g fill="none" stroke="#b8a8ff" stroke-width="1.5">
+            <path d="M373 119l38-22h35M134 232l-44-23H68M370 341l38 22h32"/>
+          </g>
+          <g fill="#8df0d5" stroke="#20243f" stroke-width="2">
+            <circle cx="373" cy="119" r="5"/><circle cx="134" cy="232" r="5"/><circle cx="370" cy="341" r="5"/>
+            <circle cx="38" cy="282" r="4"/><circle cx="497" cy="189" r="4"/><circle cx="316" cy="431" r="4"/>
+          </g>
+          <text x="456" y="103">UI</text><text x="27" y="214">API</text><text x="450" y="369">DATA</text>
+        </svg>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FOOTER -->
+    <section class="block wrap split" id="about">
+      <div>
+        <p class="eyebrow heading">01</p>
+        <h2>About me</h2>
+      </div>
+      <div class="copy">
+        <p class="opening">When I build a form, I follow the request all the way to the database.</p>
+        <p>What should the user see if a field is invalid? Does the API enforce the same permissions as the interface? I worked through questions like these during my software development internship at ATSC Global S.A. and while building a course enrollment platform for Fundación Curridabat.</p>
+        <p>I completed the academic requirements for Information Systems Engineering at Universidad Latina de Costa Rica in 2026. My cybersecurity training at Universidad Fidélitas informs how I design access controls and test edge cases.</p>
+        <p><strong>Languages</strong> &nbsp; Spanish (native) · English (C1) · Portuguese (basic)</p>
+      </div>
+    </section>
+
+    <section class="block wrap split" id="experience">
+      <div>
+        <p class="eyebrow heading">02</p>
+        <h2>Professional experience</h2>
+      </div>
+      <div class="entries">
+        <article>
+          <p class="date">Sep 2026 – Nov 2026 · Remote · Heredia, Costa Rica</p>
+          <h3>Software Developer Intern</h3>
+          <p class="org">ATSC Global S.A.</p>
+          <ul>
+            <li>Translated requirements into web features and built React components in Next.js and TypeScript.</li>
+            <li>Developed and integrated REST APIs with Node.js and worked with relational data through Prisma ORM.</li>
+            <li>Implemented authentication and role-based authorization, then tested which actions each role could perform.</li>
+            <li>Traced defects across the interface, API and database and documented fixes and test results.</li>
+          </ul>
+        </article>
+        <article>
+          <p class="date">Jan 2026 – Mar 2026 · University community service (TCU)</p>
+          <h3>Full-Stack Developer</h3>
+          <p class="org">Fundación Curridabat</p>
+          <p>I turned the foundation’s enrollment requirements into a web platform, tested the integration and presented the finished workflows to the team.</p>
+        </article>
+        <article>
+          <p class="date">May 2025 – Jun 2026 · Academic team project</p>
+          <h3>Mobile app development</h3>
+          <p class="org">ALERTACR · Universidad Latina de Costa Rica</p>
+          <p>I worked with three classmates on a mobile safety app. The university featured our team’s work on emergency alerts and location sharing.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block wrap" id="projects">
+      <p class="eyebrow heading">03</p>
+      <h2>Selected projects</h2>
+      <div class="projects">
+        <article class="card">
+          <p class="eyebrow">Web · Community service</p>
+          <h3>Fundación Curridabat</h3>
+          <p>The foundation needed to manage users and course enrollments. I designed a relational data model in SQL Server and connected React forms to Java services built with Spring Boot.</p>
+          <p>To diagnose integration issues, I compared form validation results, API responses and the records saved in the database.</p>
+        </article>
+        <article class="card">
+          <p class="eyebrow">Mobile · University team</p>
+          <h3>ALERTACR</h3>
+          <p>How can someone report an incident and share their location when asking for help?</p>
+          <p>Our team brought incident reporting, location sharing and emergency alerts together in one mobile experience.</p>
+          <a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7425287481962508288/">Read the university feature <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <p>For a public code sample, <a href="https://github.com/JJJoaquin10/Portfolio">explore this site’s HTML, CSS and JavaScript on GitHub</a>.</p>
+    </section>
+
+    <section class="block wrap split" id="skills">
+      <div>
+        <p class="eyebrow heading">04</p>
+        <h2>Skills &amp; tools</h2>
+      </div>
+      <dl class="tools">
+        <div><dt>Programming languages</dt><dd>TypeScript, JavaScript, Java, C# and SQL</dd></div>
+        <div><dt>Frontend &amp; mobile</dt><dd>React, Next.js, React Native, HTML, CSS and Tailwind CSS</dd></div>
+        <div><dt>Backend &amp; APIs</dt><dd>Node.js, Java with Spring Boot, .NET and REST API integration</dd></div>
+        <div><dt>Databases &amp; ORM</dt><dd>SQL Server, PostgreSQL, relational data modeling and Prisma ORM</dd></div>
+        <div><dt>Application security</dt><dd>Authentication, role-based authorization and input validation</dd></div>
+        <div><dt>Testing &amp; quality</dt><dd>Functional testing, integration testing, debugging and technical documentation</dd></div>
+        <div><dt>Development tools</dt><dd>Git, GitHub and GitHub Pages</dd></div>
+        <div><dt>Learning focus</dt><dd>Cloud fundamentals, DevOps and secure software delivery</dd></div>
+      </dl>
+    </section>
+
+    <section class="block wrap split" id="education">
+      <div>
+        <p class="eyebrow heading">05</p>
+        <h2>Education &amp; credentials</h2>
+      </div>
+      <div class="entries">
+        <article>
+          <p class="date">2021 – 2026</p>
+          <h3>Information Systems Engineering</h3>
+          <p class="org">Universidad Latina de Costa Rica</p>
+          <p>Completed all academic requirements in December 2026. Bachelor’s degree conferral is expected in early 2027.</p>
+        </article>
+        <article>
+          <p class="date">Nov 2024 – Mar 2025 · 96 hours</p>
+          <h3>Specialization in Cybersecurity</h3>
+          <p class="org">Universidad Fidélitas</p>
+          <p>Training in network security, cryptography, cyber risk and digital forensics, with practical labs in traffic analysis and vulnerability assessment.</p>
+        </article>
+        <article>
+          <p class="date">Course credentials</p>
+          <h3>Cisco Networking Academy</h3>
+          <a class="course" href="https://www.credly.com/badges/0b37b295-240c-4223-afae-16203a4166a2">CCNA: Switching, Routing, and Wireless Essentials <span aria-hidden="true">↗</span></a>
+          <span class="date">Dec 2025 · Credly</span>
+          <a class="course" href="https://www.credly.com/badges/ce53b8a5-359a-4495-92ca-37ebb166325f">CCNA: Introduction to Networks <span aria-hidden="true">↗</span></a>
+          <span class="date">Jan 2022 · Credly</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="block wrap">
+        <h2>Get in touch</h2>
+        <p>I’m based in Heredia, Costa Rica, and open to on-site, hybrid and remote software development roles.</p>
+        <div class="row">
+          <a class="cta email" href="mailto:jimenezserranojj03@gmail.com">jimenezserranojj03@gmail.com</a>
+          <a class="link" href="https://www.linkedin.com/in/josejoaquinjimenezs/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="link" href="https://github.com/JJJoaquin10">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
   <footer>
-    <div class="footer-brand">
-      <span>JJ.dev</span> &mdash; Built with passion in Costa Rica &#127464;&#127479;
-    </div>
-    <div class="footer-links">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-      <a href="https://github.com/JJJoaquin10" target="_blank" rel="noopener">GitHub</a>
+    <div class="wrap row">
+      <span>© 2026 José Joaquín Jiménez Serrano</span>
+      <a href="#top">Back to top ↑</a>
     </div>
   </footer>
-
   <script>
-    const progressBar = document.getElementById('scroll-progress');
-    window.addEventListener('scroll', () => {
-      const scrollTop = window.scrollY;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      progressBar.style.width = (scrollTop / docHeight * 100) + '%';
+    const menu = document.getElementById('menu');
+    const navigation = document.getElementById('navigation');
+    const header = document.querySelector('header');
+    function setMenu(open) {
+      menu.setAttribute('aria-expanded', String(open));
+      menu.textContent = open ? 'Close' : 'Menu';
+    }
+    menu.hidden = false;
+    menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+    navigation.addEventListener('click', event => {
+      if (event.target.closest('a')) setMenu(false);
     });
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-
-    const sections = document.querySelectorAll('section[id]');
-    const navLinks = document.querySelectorAll('.nav-links a');
-    window.addEventListener('scroll', () => {
-      let current = '';
-      sections.forEach(section => { if (window.scrollY >= section.offsetTop - 100) current = section.getAttribute('id'); });
-      navLinks.forEach(link => { link.style.color = link.getAttribute('href') === '#' + current ? 'var(--text)' : ''; });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        setMenu(false);
+        menu.focus();
+      }
     });
-
-    window.addEventListener('load', () => {
-      document.querySelectorAll('.stat-card').forEach((card, i) => {
-        setTimeout(() => card.classList.add('visible'), 300 + i * 100);
-      });
+    document.addEventListener('click', event => {
+      if (!header.contains(event.target) || event.target.closest('.logo')) setMenu(false);
     });
+    header.addEventListener('focusout', event => {
+      if (event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
+    });
+    window.matchMedia('(max-width: 55rem)').addEventListener('change', () => setMenu(false));
   </script>
 </body>
 </html>
